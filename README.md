@@ -55,8 +55,7 @@ External link to the official Bugatti Chiron page
 
 Download or clone this repository:
 
-git clone https://github.com/your-username/bugatti-chiron-webpage.git
-cd bugatti-chiron-webpage
+git clone https:https://github.com/Arpit-21762/Web-dev/edit/main
 
 
 Open the index.html file in any web browser.
